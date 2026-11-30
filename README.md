@@ -1,8 +1,10 @@
 <div align="center">
 
-<img src="./assets/eye-of-god.svg" alt="Ojo de Dios: Nebulosa de la Hélice" width="100%">
+<img src="./assets/eye-of-god.svg" alt="Nebulosa de la Hélice: una mirada al universo de Arthur" width="100%">
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=900&color=00E5FF&center=true&vCenter=true&width=720&height=40&lines=Hola%2C+universo;Hello%2C+world;Bonjour%2C+l%27univers;Frontend+%2B+Backend%2C+aprendiendo+cada+d%C3%ADa;M%C3%BAsica+%C2%B7+Idiomas+%C2%B7+Gym+%C2%B7+C%C3%B3digo" alt="Typing SVG"></a>
+### ARTHUR01012 · CUADERNO DE ÓRBITA
+
+<samp>Desarrollo de software · Hidalgo, México · aprendiendo en público</samp>
 
 <br>
 
@@ -13,82 +15,80 @@
 
 <br><br>
 
-📍 Hidalgo, México &nbsp;·&nbsp; 🎓 Desarrollo de Software Multiplataforma · UTHH
+**Código con intención. Música de fondo. Curiosidad sin modo avión.**
 
 </div>
 
 <img src="./assets/divider.svg" width="100%" alt="">
 
-## 🌌 Transmisión entrante
+## Señal de origen
 
 <img align="right" width="150" src="./assets/img/perfil.jpg" alt="Arturo">
 
-Soy **Arturo** (Arthur por acá). Estudio Desarrollo de Software Multiplataforma en la UTHH y vivo en la frontera entre el **frontend** y el **backend**: me gusta que lo que construyo se vea bien y que, además, funcione de verdad.
+Soy **Arturo**, aunque por aquí uso **Arthur**. Estudio Desarrollo de Software Multiplataforma en la UTHH, en Hidalgo, México. Me muevo entre frontend y backend: disfruto tanto diseñar una experiencia clara como descubrir qué pasa detrás cuando presionas un botón.
 
-Cuando no estoy en el editor, estoy con audífonos puestos, practicando idiomas, entrenando o durmiendo, que también cuenta como disciplina.
+Este perfil es una pequeña ventana a lo que estoy aprendiendo y a lo que me acompaña fuera del editor: música, idiomas, entrenamiento, historias y mi gata Cake.
 
 ```ts
 const arthur = {
   alias: "Arthur01012",
   base: "Hidalgo, México 🌎",
-  rol: "Programador",
-  estudiando: ["frontend", "backend"],
-  stack: ["TypeScript", "Java", "Kotlin", "C#", "MySQL"],
+  formación: "Desarrollo de Software Multiplataforma · UTHH",
+  explorando: ["frontend", "backend", "apps móviles"],
+  lenguajes: ["TypeScript", "Java", "Kotlin", "C#", "MySQL"],
   idiomas: ["Español", "English", "Français"],
-  gustos: ["música", "idiomas", "deporte"],
-  construyendo: ["App-Cursos", "gym-space", "MedicDate"],
-  compañera: "Cake 🐈‍⬛",
+  fueraDelEditor: ["música", "deporte", "poesía", "Cake 🐈‍⬛"],
   lema: "Código limpio, mente curiosa, volumen alto.",
 } as const;
 ```
 
 <img src="./assets/divider.svg" width="100%" alt="">
 
-## 🧬 Stack
+## Mapa de habilidades
 
-| 🎨 Frontend | ⚙️ Backend | 🧰 Herramientas |
+| Interfaz | Lógica y datos | Herramientas |
 | :---: | :---: | :---: |
-| <img src="https://skillicons.dev/icons?i=html,css,js,ts&theme=dark" alt="Frontend"> | <img src="https://skillicons.dev/icons?i=java,kotlin,cs,mysql&theme=dark" alt="Backend"> | <img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio&theme=dark" alt="Herramientas"> |
+| <img src="https://skillicons.dev/icons?i=html,css,js,ts&theme=dark" alt="HTML, CSS, JavaScript y TypeScript"> | <img src="https://skillicons.dev/icons?i=java,kotlin,cs,mysql&theme=dark" alt="Java, Kotlin, C sharp y MySQL"> | <img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio&theme=dark" alt="Git, GitHub, VS Code y Visual Studio"> |
 
 <img src="./assets/divider.svg" width="100%" alt="">
 
-## 🚀 Misiones activas
+## En construcción
 
-<!-- EDITA: ajusta estado y progreso cada vez que avances. Cada ▰ = 10% -->
+Ideas, tareas y aprendizajes en distintas etapas. El porcentaje es mi propia bitácora, no una métrica automática.
 
-| Misión | Stack | Qué es | Estado | Progreso |
-| :--- | :---: | :--- | :---: | :--- |
-| [gym-space](https://github.com/Arthur01012/gym-space) | TypeScript | Espacio digital para el mundo del gym | 🔥 En desarrollo | `▰▰▰▰▰▰▱▱▱▱ 60%` |
-| [App-Cursos](https://github.com/Arthur01012/App-Cursos) | Kotlin | Cursos desde una base de datos + inicio de sesión de usuarios | 🛰️ En órbita | `▰▰▰▰▰▰▰▱▱▱ 70%` |
-| [MedicDate](https://github.com/Arthur01012/MedicDate) | C# | Aplicación web de citas médicas, continuación del proyecto integrador | 🔥 En desarrollo | `▰▰▰▰▰▱▱▱▱▱ 50%` |
-| [inventario-App](https://github.com/Arthur01012/inventario-App) | Java | Control de inventario | 🛰️ En órbita | `▰▰▰▰▰▰▰▰▱▱ 80%` |
-| [estructura-de-datos-practicas](https://github.com/Arthur01012/estructura-de-datos-practicas) | Java | Prácticas de Estructuras de Datos | 🌠 Aprendiendo | `▰▰▰▰▱▱▱▱▱▱ 40%` |
-| Patrones móviles | Kotlin · Java | Comparativa de arquitecturas MVC, MVP y MVVM en Android Studio | 🔭 En el radar | `▱▱▱▱▱▱▱▱▱▱ 0%` |
-| Blog de Arturo | HTML · CSS | Blog personal con login, perfil, vida universitaria, mi rancho y mis gustos | ✅ Aterrizado | `▰▰▰▰▰▰▰▰▰▰ 100%` |
-| [pry_calculadora](https://github.com/Arthur01012/pry_calculadora) | — | Proyecto calculadora | ✅ Aterrizado | `▰▰▰▰▰▰▰▰▰▰ 100%` |
+| Proyecto | Tecnologías | En qué consiste | Estado |
+| :--- | :---: | :--- | :---: |
+| [gym-space](https://github.com/Arthur01012/gym-space) | TypeScript | Un espacio digital para el mundo del gym | 🔥 En desarrollo · 60% |
+| [App-Cursos](https://github.com/Arthur01012/App-Cursos) | Kotlin | Cursos desde una base de datos e inicio de sesión | 🛰️ En órbita · 70% |
+| [MedicDate](https://github.com/Arthur01012/MedicDate) | C# | Aplicación web de citas médicas, continuación del proyecto integrador | 🔥 En desarrollo · 50% |
+| [inventario-App](https://github.com/Arthur01012/inventario-App) | Java | Control de inventario | 🛰️ En órbita · 80% |
+| [estructura-de-datos-practicas](https://github.com/Arthur01012/estructura-de-datos-practicas) | Java | Prácticas de estructuras de datos | 🌠 Aprendiendo · 40% |
+| Patrones móviles | Kotlin · Java | Comparativa de MVC, MVP y MVVM en Android Studio | 🔭 En el radar |
+| Blog de Arturo | HTML · CSS | Un blog personal sobre la universidad, mi rancho y mis gustos | ✅ Aterrizado · 100% |
+| [pry_calculadora](https://github.com/Arthur01012/pry_calculadora) | — | Proyecto calculadora | ✅ Aterrizado · 100% |
 
 <img src="./assets/divider.svg" width="100%" alt="">
 
-## 🎓 Bitácora universitaria
+## Vida entre clases
 
 <div align="center">
 <img src="./assets/img/monsters-university.jpg" width="420" alt="Monsters University"><br>
-<sub>Entre clases, tareas, desveladas, estrés, horas libres y la absoluta nada.</sub>
+<sub>Clases, tareas, desveladas, horas libres y la absoluta nada.</sub>
 </div>
 
 <br>
 
-| Dato | Detalle |
+| Mi etapa actual | Detalle |
 | :--- | :--- |
 | 🏫 Carrera | Desarrollo de Software Multiplataforma · UTHH |
-| 📅 Periodo | Septiembre – Diciembre 2026 · 4° cuatrimestre, grupo C |
-| 📈 Promedio | `▰▰▰▰▰▰▰▰▰▱ 9.2 / 10` (milagrosamente) |
+| 📅 Periodo | Septiembre–diciembre de 2026 · 4.º cuatrimestre, grupo C |
+| 📈 Promedio | `▰▰▰▰▰▰▰▰▰▱` 9.2 / 10 (milagrosamente) |
 | 📚 Materias | Inglés IV · Cálculo de varias variables · Aplicaciones Web · Estructura de Datos · Análisis y Diseño de Software · Desarrollo de Apps Móviles · Ética Profesional |
-| ⏱️ Carga | 36 horas a la semana |
+| ⏱️ Carga | 36 horas por semana |
 
 <img src="./assets/divider.svg" width="100%" alt="">
 
-## 📊 Telemetría
+## Telemetría
 
 <div align="center">
 
@@ -103,109 +103,96 @@ const arthur = {
 
 <img src="./assets/divider.svg" width="100%" alt="">
 
-## 🎧 Banda sonora del universo
+## Música para compilar
 
 <div align="center">
 <img src="./assets/equalizer.svg" width="100%" alt="Ecualizador animado">
 </div>
 
-La música es el sistema operativo de todo lo demás: programo con ella, entreno con ella y, cuando algo no cabe en código, lo convierto en **letras, poemas o textos espontáneos**.
+La música acompaña casi todo: sesiones de código, entrenamiento y esos pensamientos que a veces terminan convertidos en letras, poemas o textos espontáneos.
 
-### 🪐 Artistas en órbita
+### Lo que suena últimamente
 
-| # | Artista | Tiempo escuchado | Intensidad |
-| :-: | :--- | :--- | :--- |
-| 1 | **Nsqk** | 6 h 33 min | `▰▰▰▰▰▰▰▰▰▰` |
-| 2 | Ed Maverick | 4 h 45 min | `▰▰▰▰▰▰▰▱▱▱` |
-| 3 | Kevin Kaarl | 4 h 23 min | `▰▰▰▰▰▰▰▱▱▱` |
-| 4 | LATIN MAFIA | 1 h 06 min | `▰▰▱▱▱▱▱▱▱▱` |
-| 5 | RØZ | 35 min | `▰▱▱▱▱▱▱▱▱▱` |
-| 6 | BoyWithUke | 34 min | `▰▱▱▱▱▱▱▱▱▱` |
-| 7 | Riosse | 30 min | `▰▱▱▱▱▱▱▱▱▱` |
-| 8 | Méne | 29 min | `▰▱▱▱▱▱▱▱▱▱` |
+| # | Artista | Tiempo escuchado |
+| :-: | :--- | :---: |
+| 1 | **Nsqk** | 6 h 33 min |
+| 2 | Ed Maverick | 4 h 45 min |
+| 3 | Kevin Kaarl | 4 h 23 min |
+| 4 | LATIN MAFIA | 1 h 06 min |
+| 5 | RØZ | 35 min |
+| 6 | BoyWithUke | 34 min |
+| 7 | Riosse | 30 min |
+| 8 | Méne | 29 min |
 
-<sub>Cifras de mi reproductor. Actualízalas cuando cambie el ranking.</sub>
+<sub>Cifras de mi reproductor; actualizadas a mano.</sub>
 
 <details>
-<summary>📸 Ver la captura de mi reproductor</summary>
+<summary>📸 Abrir captura del reproductor</summary>
 <br>
 <img src="./assets/img/limusic.jpg" width="100%" alt="Captura de mis estadísticas de música">
 </details>
 
-### 🔁 Lo que siempre regresa
+### En repeat
 
 <div align="center">
 <img src="./assets/img/ultra-sodade.jpg" width="460" alt="Portada de ULTRA SODADE"><br>
-<sub>ULTRA SODADE, de Kevin Kaarl, siempre vuelve a la lista.</sub>
+<sub><em>ULTRA SODADE</em>, de Kevin Kaarl: siempre encuentra el camino de vuelta.</sub>
 </div>
 
 <br>
 
-| Artista | Canciones en repeat |
+| Estación | Repetición actual |
 | :--- | :--- |
 | Kevin Kaarl | *como me encanta* · *y está bien* · *que pasa si me voy?* · *Esta noche* · *Travis y Hunter* |
 | Nsqk | *Hombre De Bien* · *Antagonista* · *ROY* |
 | Ed Maverick | *lo que pienso* · *LA NUBE EN EL JARDÍN* |
-| Más | *Les* · *House Of Balloons / Glass Table Girls* · *SIGO AL PENDIENTE* · *Si En Tu Mente Estuve* · *All For Us* |
+| Otras canciones | *Les* · *House Of Balloons / Glass Table Girls* · *SIGO AL PENDIENTE* · *Si En Tu Mente Estuve* · *All For Us* |
 | Álbumes | *ULTRA SODADE* · *LA NUBE EN EL JARDÍN* · *mosca* · *eduardo* · *Burnout* |
-| También escucho | Fred again.. · Childish Gambino · The Weeknd · Labrinth · Rojuu · YEYO · Fuerza Regida |
-
-<!--
-🎧 SPOTIFY (opcional): entra a https://spotify-github-profile.kittinan.vercel.app/ , autoriza tu cuenta,
-copia tu uid y descomenta este bloque cambiando TU_UID:
-
-<div align="center">
-<a href="https://open.spotify.com/user/TU_UID"><img src="https://spotify-github-profile.kittinan.vercel.app/api/view?uid=TU_UID&cover_image=true&theme=novatorem&show_offline=true&background_color=0a0e27&interchange=false&bar_color=00e5ff&bar_color_cover=true" width="480" alt="Spotify"></a>
-</div>
--->
+| También suenan | Fred again.. · Childish Gambino · The Weeknd · Labrinth · Rojuu · YEYO · Fuerza Regida |
 
 <img src="./assets/divider.svg" width="100%" alt="">
 
-## 🗣️ Idiomas
+## Palabras en progreso
 
-<!-- EDITA: ajusta las barras a tu nivel real -->
-
-| Idioma | Nivel | Señal |
-| :--- | :--- | :--- |
-| 🇲🇽 Español (México) | Nativo, con insultos incluidos | `▰▰▰▰▰▰▰▰▰▰` |
-| 🇺🇸 English | En práctica constante (Inglés IV) | `▰▰▰▰▰▰▱▱▱▱` |
-| 🇫🇷 Français | En práctica, por desgracia 😅 | `▰▰▰▱▱▱▱▱▱▱` |
+| Idioma | Mi nivel actual |
+| :--- | :--- |
+| 🇲🇽 Español (México) | Nativo, con insultos incluidos |
+| 🇺🇸 English | En práctica constante · Inglés IV |
+| 🇫🇷 Français | En práctica, por desgracia 😅 |
 
 <img src="./assets/divider.svg" width="100%" alt="">
 
-## 🏋️ Entrenamiento
+## Fuera del teclado
 
-| Disciplina | En mi órbita |
+| Actividad | En mi órbita |
 | :--- | :--- |
 | 🏋️ Gym | Pesado y al fallo |
 | 🥋 Taekwondo | En práctica |
 | 🥊 Muay Thai | En práctica |
 | 😴 Descanso | Recuperación nivel experto |
 
-🏅 Referente: CJ Nickolas OLY
+🏅 **Referente:** CJ Nickolas OLY
 
-<img src="./assets/divider.svg" width="100%" alt="">
-
-## ☄️ Otras órbitas
+<br>
 
 <table>
   <tr>
-    <td width="50%" align="center"><img src="./assets/img/apex-legends.jpg" width="100%" alt="Apex Legends"><br><sub>🎮 Apex Legends: para jugar en equipo y enojarme cuando pierdo por confiar en mis compañeros.</sub></td>
-    <td width="50%" align="center"><img src="./assets/img/harry-potter.jpg" width="100%" alt="Harry Potter"><br><sub>🎬 Harry Potter y el misterio del príncipe, una de las que vuelvo a ver sin quejarme.</sub></td>
+    <td width="50%" align="center"><img src="./assets/img/apex-legends.jpg" width="100%" alt="Apex Legends"><br><sub>🎮 Para jugar en equipo y enojarme cuando pierdo por confiar en mis compañeros.</sub></td>
+    <td width="50%" align="center"><img src="./assets/img/harry-potter.jpg" width="100%" alt="Harry Potter y el misterio del príncipe"><br><sub>🎬 Una de las películas que vuelvo a ver sin quejarme.</sub></td>
   </tr>
 </table>
 
-| | |
+| También me gusta | Mi lista |
 | :--- | :--- |
 | 🎮 Juegos | Minecraft · Roblox · Fortnite · Clash Royale · Apex Legends |
 | 📺 Series | Criminal Minds · The Good Doctor · The 100 · Invincible |
 | 🎬 Películas | Ratatouille · Harry Potter y el misterio del príncipe · Pacific Rim · A dos metros de ti · Yo antes de ti |
-| 🎨 Estética | Colores pastel y personajes como Snoopy, Domo-kun y My Melody |
-| 🍰 Más | Cocinar postres · filosofía y romance · Cake, mi compañera felina · clima frío y Navidad |
+| 🎨 Estética | Colores pastel, Snoopy, Domo-kun y My Melody |
+| 🍰 Pequeñas cosas | Cocinar postres · filosofía y romance · Cake, mi compañera felina · clima frío y Navidad |
 
 <img src="./assets/divider.svg" width="100%" alt="">
 
-## 🌄 Mi rancho
+## De donde vengo
 
 <div align="center">
 <img src="./assets/img/xantolo.jpg" width="560" alt="Xantolo en mi tierra"><br>
@@ -214,11 +201,11 @@ copia tu uid y descomenta este bloque cambiando TU_UID:
 
 <br>
 
-Vengo de un lugar rodeado de cerros, caminos de tierra y muchas plantas. Después de horas frente a la computadora, no hay nada como salir y ver algo que no sea código.
+Vengo de un lugar de cerros, caminos de tierra y muchas plantas. Después de horas frente a la computadora, salir y mirar algo que no sea código también cuenta como recargar batería.
 
-| Lo que más recuerdo | |
+| Lo que me llevo | Un pedacito de casa |
 | :--- | :--- |
-| 🌼 Xantolo | La fiesta que llena los pueblos de música, flores y comida |
+| 🌼 Xantolo | Pueblos llenos de música, flores y comida |
 | 🥾 Paseos | Cerros, ríos y lugares donde todavía no hay señal |
 | 🌮 Comida | Enchiladas con cecina, bocoles y todo lo hecho en comal (en esto sí me considero experto) |
 
@@ -229,13 +216,14 @@ Vengo de un lugar rodeado de cerros, caminos de tierra y muchas plantas. Despué
 
 <img src="./assets/divider.svg" width="100%" alt="">
 
-## 🎁 Zona secreta
+## Zona secreta
 
 <div align="center">
 
-<a href="https://github.com/Arthur01012/Arthur01012/raw/main/assets/media/zona-secreta.mp4"><img src="./assets/img/zona-secreta.jpg" width="380" alt="Zona secreta"></a>
+<a href="https://github.com/Arthur01012/Arthur01012/raw/main/assets/media/zona-secreta.mp4"><img src="./assets/img/zona-secreta.jpg" width="380" alt="Vista previa de la zona secreta"></a>
 
-<sub>No le des clic. En serio. &nbsp;·&nbsp; <a href="https://github.com/Arthur01012/Arthur01012/raw/main/assets/media/zona-secreta.mp3">🔊 O solo el audio</a></sub>
+<br>
+<sub>No le des clic. En serio. · <a href="https://github.com/Arthur01012/Arthur01012/raw/main/assets/media/zona-secreta.mp3">🔊 O solo el audio</a></sub>
 
 </div>
 
