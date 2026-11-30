@@ -21,6 +21,8 @@
 
 ## 🌌 Transmisión entrante
 
+<img align="right" width="150" src="./assets/img/perfil.jpg" alt="Arturo">
+
 Soy **Arturo** (Arthur por acá). Estudio Desarrollo de Software Multiplataforma en la UTHH y vivo en la frontera entre el **frontend** y el **backend**: me gusta que lo que construyo se vea bien y que, además, funcione de verdad.
 
 Cuando no estoy en el editor, estoy con audífonos puestos, practicando idiomas, entrenando o durmiendo, que también cuenta como disciplina.
@@ -62,7 +64,27 @@ const arthur = {
 | [inventario-App](https://github.com/Arthur01012/inventario-App) | Java | Control de inventario | 🛰️ En órbita | `▰▰▰▰▰▰▰▰▱▱ 80%` |
 | [estructura-de-datos-practicas](https://github.com/Arthur01012/estructura-de-datos-practicas) | Java | Prácticas de Estructuras de Datos | 🌠 Aprendiendo | `▰▰▰▰▱▱▱▱▱▱ 40%` |
 | Patrones móviles | Kotlin · Java | Comparativa de arquitecturas MVC, MVP y MVVM en Android Studio | 🔭 En el radar | `▱▱▱▱▱▱▱▱▱▱ 0%` |
+| Blog de Arturo | HTML · CSS | Blog personal con login, perfil, vida universitaria, mi rancho y mis gustos | ✅ Aterrizado | `▰▰▰▰▰▰▰▰▰▰ 100%` |
 | [pry_calculadora](https://github.com/Arthur01012/pry_calculadora) | — | Proyecto calculadora | ✅ Aterrizado | `▰▰▰▰▰▰▰▰▰▰ 100%` |
+
+<img src="./assets/divider.svg" width="100%" alt="">
+
+## 🎓 Bitácora universitaria
+
+<div align="center">
+<img src="./assets/img/monsters-university.jpg" width="420" alt="Monsters University"><br>
+<sub>Entre clases, tareas, desveladas, estrés, horas libres y la absoluta nada.</sub>
+</div>
+
+<br>
+
+| Dato | Detalle |
+| :--- | :--- |
+| 🏫 Carrera | Desarrollo de Software Multiplataforma · UTHH |
+| 📅 Periodo | Septiembre – Diciembre 2026 · 4° cuatrimestre, grupo C |
+| 📈 Promedio | `▰▰▰▰▰▰▰▰▰▱ 9.2 / 10` (milagrosamente) |
+| 📚 Materias | Inglés IV · Cálculo de varias variables · Aplicaciones Web · Estructura de Datos · Análisis y Diseño de Software · Desarrollo de Apps Móviles · Ética Profesional |
+| ⏱️ Carga | 36 horas a la semana |
 
 <img src="./assets/divider.svg" width="100%" alt="">
 
@@ -104,7 +126,20 @@ La música es el sistema operativo de todo lo demás: programo con ella, entreno
 
 <sub>Cifras de mi reproductor. Actualízalas cuando cambie el ranking.</sub>
 
+<details>
+<summary>📸 Ver la captura de mi reproductor</summary>
+<br>
+<img src="./assets/img/limusic.jpg" width="100%" alt="Captura de mis estadísticas de música">
+</details>
+
 ### 🔁 Lo que siempre regresa
+
+<div align="center">
+<img src="./assets/img/ultra-sodade.jpg" width="460" alt="Portada de ULTRA SODADE"><br>
+<sub>ULTRA SODADE, de Kevin Kaarl, siempre vuelve a la lista.</sub>
+</div>
+
+<br>
 
 | Artista | Canciones en repeat |
 | :--- | :--- |
@@ -153,18 +188,69 @@ copia tu uid y descomenta este bloque cambiando TU_UID:
 
 ## ☄️ Otras órbitas
 
+<table>
+  <tr>
+    <td width="50%" align="center"><img src="./assets/img/apex-legends.jpg" width="100%" alt="Apex Legends"><br><sub>🎮 Apex Legends: para jugar en equipo y enojarme cuando pierdo por confiar en mis compañeros.</sub></td>
+    <td width="50%" align="center"><img src="./assets/img/harry-potter.jpg" width="100%" alt="Harry Potter"><br><sub>🎬 Harry Potter y el misterio del príncipe, una de las que vuelvo a ver sin quejarme.</sub></td>
+  </tr>
+</table>
+
 | | |
 | :--- | :--- |
 | 🎮 Juegos | Minecraft · Roblox · Fortnite · Clash Royale · Apex Legends |
 | 📺 Series | Criminal Minds · The Good Doctor · The 100 · Invincible |
 | 🎬 Películas | Ratatouille · Harry Potter y el misterio del príncipe · Pacific Rim · A dos metros de ti · Yo antes de ti |
+| 🎨 Estética | Colores pastel y personajes como Snoopy, Domo-kun y My Melody |
 | 🍰 Más | Cocinar postres · filosofía y romance · Cake, mi compañera felina · clima frío y Navidad |
+
+<img src="./assets/divider.svg" width="100%" alt="">
+
+## 🌄 Mi rancho
+
+<div align="center">
+<img src="./assets/img/xantolo.jpg" width="560" alt="Xantolo en mi tierra"><br>
+<sub>Xantolo. Foto: GreydiNaranjo</sub>
+</div>
 
 <br>
 
+Vengo de un lugar rodeado de cerros, caminos de tierra y muchas plantas. Después de horas frente a la computadora, no hay nada como salir y ver algo que no sea código.
+
+| Lo que más recuerdo | |
+| :--- | :--- |
+| 🌼 Xantolo | La fiesta que llena los pueblos de música, flores y comida |
+| 🥾 Paseos | Cerros, ríos y lugares donde todavía no hay señal |
+| 🌮 Comida | Enchiladas con cecina, bocoles y todo lo hecho en comal (en esto sí me considero experto) |
+
+<div align="center">
+<br>
+<img src="./assets/img/eclipse.jpg" width="62%" alt="Fases de la Luna">
+</div>
+
+<img src="./assets/divider.svg" width="100%" alt="">
+
+## 🎁 Zona secreta
+
 <div align="center">
 
-💫 **Mi estrella favorita del universo: etzi** 💫
+<a href="https://github.com/Arthur01012/Arthur01012/raw/main/assets/media/zona-secreta.mp4"><img src="./assets/img/zona-secreta.jpg" width="380" alt="Zona secreta"></a>
+
+<sub>No le des clic. En serio. &nbsp;·&nbsp; <a href="https://github.com/Arthur01012/Arthur01012/raw/main/assets/media/zona-secreta.mp3">🔊 O solo el audio</a></sub>
+
+</div>
+
+<img src="./assets/divider.svg" width="100%" alt="">
+
+<div align="center">
+
+### 💫 Mi estrella favorita del universo: etzi 💫
+
+<table>
+  <tr>
+    <td><img src="./assets/img/etzi-1.jpg" width="260" alt="etzi"></td>
+    <td><img src="./assets/img/etzi-2.jpg" width="260" alt="etzi"></td>
+  </tr>
+</table>
 
 <br>
 
